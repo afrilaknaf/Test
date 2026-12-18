@@ -13,6 +13,7 @@ function App() {
 
   return (
     <>
+      <h1> Welcome to my site </h1>
       <Navbar/>
       <Routes>
         <Route index element={<Hero/>}/> 
